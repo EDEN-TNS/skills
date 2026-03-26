@@ -37,6 +37,7 @@
 - 스킬 메타 정보는 `skills-lock.json`에서 확인할 수 있습니다.
 - 스킬별 상세 설명/규칙은 각 폴더의 `SKILL.md`를 참고하세요.
 - 일부 스킬은 추가 문서(`rules`, `README.md`, `mcp.md` 등)를 함께 포함합니다.
+- 일반적으로 스킬은 vercel skill에서 다운로드 https://skills.sh
 
 ## 사용 방법
 
@@ -75,21 +76,19 @@ else
 
   git clone --depth 1 --single-branch "$REPO_URL" "$DEST_DIR"
 fi
-````
+```
 
 ## Notes
 
 - This does not overwrite this installer skill, because the repo is cloned into `.cursor/skills/`.
 - If Cursor does not auto-discover the imported skills due to directory depth, adjust `DEST_DIR` to match how you want skills to be laid out.
 
-```
+````
 
 2. cursor agent 에서 스킬 셋업 요청
-
 
 ## 업데이트 원칙 (권장)
 
 - 스킬 추가 시: `.agents/skills/<skill-name>/SKILL.md` 생성
 - 외부 소스 동기화 시: `skills-lock.json` 해시 업데이트
 - 팀 공통 규칙 변경 시: README와 스킬 문서를 같이 갱신
-```
